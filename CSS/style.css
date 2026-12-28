@@ -1,5 +1,7 @@
 body{
     margin: 0px;
+    border:3px solid;
+    display: flow-root;
 }
 #p1{
     color:blue;
@@ -20,6 +22,8 @@ h1{
     border-style:solid;
     background-color:yellow;
     box-shadow: 10px 10px 5px grey;
+    margin-top:50px;
+    margin-bottom:50px;
 }
 .even{
     color:green;
@@ -45,4 +49,17 @@ p{
 }
 #box2{
    background-color:blue;
+}
+#img2{
+    float:left;
+    margin: 10px;
+}
+#img3{
+    float:right;
+    margin-left:10px;
+}
+div{
+    border: 3px solid;
+    height: 100px;
+    overflow: auto;
 }
