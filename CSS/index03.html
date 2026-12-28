@@ -1,46 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>for css</title>
+    <title>CSS-Fundamentals</title>
+
+    <!-- ================================================== -->
+    <!-- 01. INTERNAL CSS                                    -->
+    <!-- ================================================== -->
+
     <style>
-        body{
+        body {
             background-color: #dea5e4;
         }
     </style>
+
+    <!-- ================================================== -->
+    <!-- 02. EXTERNAL CSS                                    -->
+    <!-- ================================================== -->
+
     <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
-    <!--Inline, internal, external-->
+
+    <!-- ================================================== -->
+    <!-- 03. TYPES OF CSS                                    -->
+    <!-- ================================================== -->
+
+    <!-- Inline, internal, external -->
+
     <h1 style="color: white;">This is my website</h1>
+
+
+    <!-- ================================================== -->
+    <!-- 04. CSS SELECTORS: ID AND CLASS                     -->
+    <!-- ================================================== -->
+
+    <!-- ID selector example -->
+
     <div id="box1"></div><!--for shadows demo the yellow box-->
+
+    <!-- Class and ID selector examples -->
+
     <div class="box" id="box2">b2</div>
     <div class="box" id="box3">b3</div>
+
+    <!-- Paragraphs using ID and class selectors -->
+
     <p id="p1" class="odd">lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
     <p class="even">lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
     <p class="odd">lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
     <p class="even">lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
+
+    <!-- ================================================== -->
+    <!-- 05. FLOAT PROPERTY                                  -->
+    <!-- ================================================== -->
+
     <b>i want the text to wrap around the imag to avoid wasting space USE <u>"float"</u></b>
+
     <p>lorem i
-    <img src="img02.jpg" height="150px" id="img2">
+        <img src="img02.jpg" height="150px" id="img2">
+
     <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
     psum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
     <img src="img03.jpg" height="150px" id="img3">
+
     <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
-     <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
-     <p><h3>NOTE: To make the image not flow outside its border (body's border) use "flow-root" in body's style</h3></p>
-     <hr>
-     <b><h3>Next we see "overflow" property</h3></b>
-     <div>
+
+    <p>lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
+
+    <p>
+        <h3>NOTE: To make the image not flow outside its border (body's border) use "flow-root" in body's style</h3>
+    </p>
+
+
+    <!-- ================================================== -->
+    <!-- 06. OVERFLOW PROPERTY                               -->
+    <!-- ================================================== -->
+
+    <hr>
+
+    <b><h3>Next we see "overflow" property</h3></b>
+
+    <div>
         <p>
             lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum. lorem ipsum dolor sit amet consectetur adipisicing elit.
         </p>
-     </div>
-     <p>visible: it shows all content;</p>
-     <p>auto: it shows a scrollbar when needed;</p>
-     <p>hidden: it clips the content;</p>
-     <p>scroll: it always shows a scrollbar;</p>
-     <p>clip: it clips the content;</p>
+    </div>
+
+    <!-- Different overflow property values -->
+
+    <p>Different overflow property values:-- <br>
+    1. visible: it shows all content<br>
+    2. hidden: it clips the content;<br>
+    3. auto: it shows a scrollbar when needed;<br>
+    4. scroll: it always shows a scrollbar;<br>
+    5. clip: it clips the content;</p>
+
 </body>
 </html>

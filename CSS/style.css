@@ -1,64 +1,138 @@
-body{
+/* ================================================== */
+/* 01. BODY STYLING                                    */
+/* ================================================== */
+
+body {
     margin: 0px;
-    border:3px solid;
+    border: 3px solid;
     display: flow-root;
 }
-#p1{
-    color:blue;
-    border-top-style:solid;
-    border-top-width:medium;
-    border-top-color:green;
+
+
+/* ================================================== */
+/* 02. ID SELECTOR AND BORDER PROPERTIES               */
+/* ================================================== */
+
+/* Paragraph ID selector */
+
+#p1 {
+    color: blue;
+    border-top-style: solid;
+    border-top-width: medium;
+    border-top-color: green;
 }
-h1{
-    border-style:outset;
-    border-width:thick;
-    border-color:purple;
-    border-radius:10px;
+
+
+/* ================================================== */
+/* 03. HEADING STYLING                                 */
+/* ================================================== */
+
+h1 {
+    border-style: outset;
+    border-width: thick;
+    border-color: purple;
+    border-radius: 10px;
+
+    /* Multiple text shadows */
+
     text-shadow: 20px 2px 5px red, -10px 1px 3px blue;
 }
-#box1{
-    width:100px;
-    height:100px;
-    border-style:solid;
-    background-color:yellow;
+
+
+/* ================================================== */
+/* 04. BOX STYLING AND BOX SHADOW                      */
+/* ================================================== */
+
+#box1 {
+    width: 100px;
+    height: 100px;
+    border-style: solid;
+    background-color: yellow;
+
+    /* Box shadow */
+
     box-shadow: 10px 10px 5px grey;
-    margin-top:50px;
-    margin-bottom:50px;
+
+    margin-top: 50px;
+    margin-bottom: 50px;
 }
-.even{
-    color:green;
+
+
+/* ================================================== */
+/* 05. CLASS SELECTOR AND FONT PROPERTIES             */
+/* ================================================== */
+
+.even {
+    color: green;
     font-family: Verdana, sans-serif;
-    font-size:large;
-    font-weight:bold;
-    font-style:italic;
-    border-bottom-style:solid;
-    border-bottom-width:medium;
-    border-bottom-color:blue;
-    border-left:3px dotted red;
+    font-size: large;
+    font-weight: bold;
+    font-style: italic;
+
+    border-bottom-style: solid;
+    border-bottom-width: medium;
+    border-bottom-color: blue;
+
+    border-left: 3px dotted red;
 }
-p{
-    color:red;
-    
+
+
+/* ================================================== */
+/* 06. ELEMENT SELECTOR                                */
+/* ================================================== */
+
+p {
+    color: brown;
 }
-.box{
-    width:100px;
-    height:100px;
-    border-style:solid;
-    background-color:green;
-    font-size:medium
+
+
+/* ================================================== */
+/* 07. COMMON BOX CLASS                                */
+/* ================================================== */
+
+.box {
+    width: 100px;
+    height: 100px;
+    border-style: solid;
+    background-color: green;
+    font-size: medium
 }
-#box2{
-   background-color:blue;
+
+
+/* ================================================== */
+/* 08. INDIVIDUAL BOX STYLING                          */
+/* ================================================== */
+
+#box2 {
+    background-color: blue;
 }
-#img2{
-    float:left;
+
+
+/* ================================================== */
+/* 09. FLOAT PROPERTY                                  */
+/* ================================================== */
+
+/* Left floating image */
+
+#img2 {
+    float: left;
     margin: 10px;
 }
-#img3{
-    float:right;
-    margin-left:10px;
+
+
+/* Right floating image */
+
+#img3 {
+    float: right;
+    margin-left: 10px;
 }
-div{
+
+
+/* ================================================== */
+/* 10. OVERFLOW PROPERTY                               */
+/* ================================================== */
+
+div {
     border: 3px solid;
     height: 100px;
     overflow: auto;
