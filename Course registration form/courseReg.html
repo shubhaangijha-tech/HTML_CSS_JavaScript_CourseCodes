@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration</title>
+    <link rel="stylesheet" href="style02.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1 style="text-align:center">SHIV NADAR UNIVERSITY CHENNAI</h1>
+        <h2 style="text-align:center">COURSE REGISTRATION PORTAL</h2>
+        <p style="text-align:center">Welcome! Register for your preferred course here.</p>
+    </header>
+    <img src="img01.jpg" height="300px" alt="Shiv Nadar University Chennai" class="center-img">
+
+    <hr>
+
+    <h2 style="text-align:center">Register your courses here!!!</h2>
+
+    <hr>
+
+    <form action="index.php" method="post">
+
+        <h3>Personal Details</h3>
+
+        <label for="name">Your Name: </label>
+        <input type="text" id="name" name="name"
+        placeholder="Enter your name" required><br><br>
+
+        <label for="age">Age: </label>
+        <input type="number" id="age" name="age"
+        placeholder="Enter your age" required><br><br>
+
+        <label for="bday">DOB: </label>
+        <input type="date" id="bday" name="bday" required><br><br>
+
+
+        <h3>Educational Details</h3>
+
+        <label for="college">College Name: </label>
+        <input type="text" id="college" name="college"
+        placeholder="Enter your college name" required><br><br>
+
+        <label for="CQ">Current Qualification: </label>
+        <select id="CQ" name="qualification">
+            <option value="">--Select a qualification--</option>
+            <option value="1st">1st yr</option>
+            <option value="2nd">2nd yr</option>
+            <option value="3rd">3rd yr</option>
+            <option value="4th">4th yr</option>
+        </select><br><br>
+
+        <label for="dept">Department: </label>
+        <input type="text" id="dept" name="dept"
+        placeholder="CSE/EEE/BME/ME/ECE/CE" required><br><br>
+
+        <label for="email">College Email: </label>
+        <input type="email" id="email" name="email"
+        placeholder="abcde@snuchennai.edu.in" required><br><br>
+
+
+        <h3>Course Details</h3>
+
+        <table>
+
+            <tr>
+                <th>Course Id</th>
+                <th>Course Name</th>
+                <th>Course Duration</th>
+                <th>Mode</th>
+            </tr>
+
+            <tr>
+                <td>EN1034</td>
+                <td>English</td>
+                <td>3 months</td>
+                <td>Hybrid</td>
+            </tr>
+
+            <tr>
+                <td>EP2038</td>
+                <td>Engineering Physics</td>
+                <td>6 months</td>
+                <td>Offline</td>
+            </tr>
+
+            <tr>
+                <td>CS1089</td>
+                <td>Programming in C</td>
+                <td>3 months</td>
+                <td>Hybrid</td>
+            </tr>
+
+            <tr>
+                <td>MA2065</td>
+                <td>Engineering Maths</td>
+                <td>6 months</td>
+                <td>Hybrid</td>
+            </tr>
+
+        </table>
+
+        <br>
+
+        <label for="course">Course Name: </label>
+        <select id="course" name="course">
+            <option value="">--Select a course--</option>
+            <option value="Eng">English</option>
+            <option value="EP">Engineering Physics</option>
+            <option value="C">Programming in C</option>
+            <option value="EM">Engineering Maths</option>
+        </select><br><br>
+
+
+        <label>Course Duration: </label>
+
+        <input type="radio" id="3months"
+        name="duration" value="3months">
+        <label for="3months">3 Months</label>
+
+        <input type="radio" id="6months"
+        name="duration" value="6months">
+        <label for="6months">6 Months</label><br><br>
+
+
+        <label>Mode of Learning: </label>
+
+        <input type="radio" id="online"
+        name="mode" value="online">
+        <label for="online">Online</label>
+
+        <input type="radio" id="offline"
+        name="mode" value="offline">
+        <label for="offline">Offline</label><br><br>
+
+
+        <h3 style="text-align:center">Declaration</h3>
+
+        <input type="checkbox" id="confirm"
+        name="confirmation" value="yes" required>
+
+        <label for="confirm">
+            I hereby confirm that the details provided above
+            are true and correct.
+        </label>
+
+        <br><br>
+
+        <input type="submit" value="Register Now">
+
+    </form>
+
+    <hr>
+
+    <!-- Footer Section -->
+    <footer>
+
+        <h3>Contact Us</h3>
+
+        <p>Email: admissions@snuchennai.edu.in</p>
+
+        <p>Shiv Nadar University Chennai</p>
+
+        <p style="text-align:center">&copy; 2026 Course Registration Portal. All Rights Reserved.</p>
+
+        <p style="text-align:center">Thank you for visiting our registration portal!</p>
+
+    </footer>
+
+</body>
+</html>

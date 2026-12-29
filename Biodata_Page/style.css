@@ -1,0 +1,37 @@
+h1{
+    font-family:'Courier New', Courier, monospace Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color:white;
+    padding: 15px;
+}
+body{
+    background-color: rgb(233, 220, 201);
+    border: 3px solid rgb(133, 88, 88);
+    border-radius:10px;
+    padding: 20px;
+    margin: 20px;
+}
+h2{
+     font-family:'Courier New', Courier, monospace Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color:white;
+    background-color:  rgb(133, 88, 88);
+    text-align:center;
+
+}
+hr {
+        border: 1px solid rgb(133, 88, 88);
+}
+.p1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h3{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border: 2px solid rgb(133, 88, 88);
+    border-radius: 20px;
+    padding: 10px;
+    width: fit-content;
+    
+}
+#p01{
+    color:rgb(133, 88, 88);
+    font-size: medium;
+}
