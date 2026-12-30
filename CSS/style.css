@@ -2,14 +2,36 @@
 /* 01. BODY STYLING                                    */
 /* ================================================== */
 
+/* body selects the entire webpage.
+
+   margin: removes the default space around the webpage.
+   border: adds a 3px solid border around the body.
+   display: flow-root keeps floated elements contained
+            within the body.
+
+   background-image: sets an image as the background.
+   background-attachment: fixed keeps the background
+                          stationary while scrolling. */
+
 body {
     margin: 0px;
     border: 3px solid;
+
+    /* Contains floated elements inside the body */
     display: flow-root;
-    /*BACKGROUND IMAGE*/
+
+    /* BACKGROUND IMAGE */
+
     background-image: url(bg_img.jpg);
-    /*background-repeat,background-position,,background-size:cover*/
-    background-repeat: fixed;
+
+    /* Background image properties */
+
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    /* Other background properties to explore:
+       background-position
+       background-size: cover */
 }
 
 
@@ -17,10 +39,20 @@ body {
 /* 02. ID SELECTOR AND BORDER PROPERTIES               */
 /* ================================================== */
 
-/* Paragraph ID selector */
+/* ID SELECTOR: #p1
+
+   The # symbol is used to select an element by its ID.
+
+   color: changes the text colour.
+
+   Border properties:
+   border-top-style: specifies the top border style.
+   border-top-width: specifies the top border thickness.
+   border-top-color: specifies the top border colour. */
 
 #p1 {
     color: blue;
+
     border-top-style: solid;
     border-top-width: medium;
     border-top-color: green;
@@ -31,6 +63,21 @@ body {
 /* 03. HEADING STYLING                                 */
 /* ================================================== */
 
+/* ELEMENT SELECTOR: h1
+
+   Selects all h1 elements on the webpage.
+
+   border-style: outset gives the border a raised appearance.
+   border-width: controls border thickness.
+   border-color: sets the border colour.
+   border-radius: rounds the corners of the border.
+
+   text-shadow:
+   Syntax: horizontal vertical blur colour
+
+   Multiple shadows can be added by separating
+   them with commas. */
+
 h1 {
     border-style: outset;
     border-width: thick;
@@ -39,7 +86,8 @@ h1 {
 
     /* Multiple text shadows */
 
-    text-shadow: 20px 2px 5px red, -10px 1px 3px blue;
+    text-shadow: 20px 2px 5px red,
+                 -10px 1px 3px blue;
 }
 
 
@@ -47,9 +95,22 @@ h1 {
 /* 04. BOX STYLING AND BOX SHADOW                      */
 /* ================================================== */
 
+/* ID SELECTOR: #box1
+
+   width and height: specify box dimensions.
+   border-style: adds a border around the box.
+   background-color: sets the box's background colour.
+
+   box-shadow:
+   Syntax: horizontal vertical blur colour
+
+   margin-top and margin-bottom add space outside
+   the box on its top and bottom sides. */
+
 #box1 {
     width: 100px;
     height: 100px;
+
     border-style: solid;
     background-color: yellow;
 
@@ -63,11 +124,31 @@ h1 {
 
 
 /* ================================================== */
-/* 05. CLASS SELECTOR AND FONT PROPERTIES             */
+/* 05. CLASS SELECTOR AND FONT PROPERTIES              */
 /* ================================================== */
+
+/* CLASS SELECTOR: .even
+
+   The dot (.) is used to select elements by class.
+
+   Font properties:
+
+   font-family: specifies the typeface.
+   font-size: controls the text size.
+   font-weight: controls the thickness of text.
+   font-style: makes text normal or italic.
+
+   Border properties:
+
+   border-bottom: styles the bottom border.
+   border-left: styles the left border.
+
+   Shorthand border syntax:
+   width | style | colour */
 
 .even {
     color: green;
+
     font-family: Verdana, sans-serif;
     font-size: large;
     font-weight: bold;
@@ -85,6 +166,15 @@ h1 {
 /* 06. ELEMENT SELECTOR                                */
 /* ================================================== */
 
+/* ELEMENT SELECTOR: p
+
+   Selects ALL paragraph elements on the webpage.
+
+   This gives every paragraph an orange-red text colour.
+
+   Note: More specific selectors such as #p1 and .even
+   can override this colour because of CSS specificity. */
+
 p {
     color: orangered;
 }
@@ -94,18 +184,37 @@ p {
 /* 07. COMMON BOX CLASS                                */
 /* ================================================== */
 
+/* CLASS SELECTOR: .box
+
+   Both box2 and box3 share this class.
+
+   This allows us to apply the same dimensions,
+   border, background and font size to both boxes.
+
+   Individual properties can still be changed
+   using their respective ID selectors. */
+
 .box {
     width: 100px;
     height: 100px;
+
     border-style: solid;
     background-color: green;
-    font-size: medium
+
+    font-size: medium;
 }
 
 
 /* ================================================== */
 /* 08. INDIVIDUAL BOX STYLING                          */
 /* ================================================== */
+
+/* ID SELECTOR: #box2
+
+   Overrides the common background colour
+   applied through the .box class.
+
+   box2 becomes blue, while box3 remains green. */
 
 #box2 {
     background-color: blue;
@@ -116,7 +225,15 @@ p {
 /* 09. FLOAT PROPERTY                                  */
 /* ================================================== */
 
-/* Left floating image */
+/* FLOAT: LEFT
+
+   float: left moves the image towards the left side
+   of its containing area.
+
+   The surrounding text wraps around the right side
+   of the image.
+
+   margin adds spacing between the image and text. */
 
 #img2 {
     float: left;
@@ -124,7 +241,14 @@ p {
 }
 
 
-/* Right floating image */
+/* FLOAT: RIGHT
+
+   float: right moves the image towards the right side.
+
+   The surrounding text wraps around its left side.
+
+   margin-left adds space between the image
+   and the text on its left. */
 
 #img3 {
     float: right;
@@ -135,6 +259,31 @@ p {
 /* ================================================== */
 /* 10. OVERFLOW PROPERTY                               */
 /* ================================================== */
+
+/* OVERFLOW
+
+   overflow controls how content behaves when it
+   exceeds the available dimensions of its container.
+
+   Here:
+   border: creates a visible boundary.
+   height: restricts the container to 100px.
+   overflow: auto adds scrollbars when necessary.
+
+   WHY IS IT USED?
+
+   Imagine a box with a fixed height of 100px,
+   but its content needs 200px of vertical space.
+
+   Without overflow control, content may extend
+   outside the box.
+
+   overflow: auto allows the user to scroll through
+   the extra content without increasing the box height.
+
+   NOTE:
+   This div selector applies to ALL div elements,
+   including the boxes created earlier. */
 
 div {
     border: 3px solid;
