@@ -1,31 +1,85 @@
-body{
-    margin:0px;
+/* ================================================== */
+/* 1. GENERAL PAGE STYLING */
+/* ================================================== */
+
+
+/* Remove the browser's default body margin */
+body {
+    margin: 0px;
 }
-main{
-    margin-left:20px;
-    margin-right:20px;
+
+
+/* Add spacing around the main page content */
+main {
+    margin-left: 20px;
+    margin-right: 20px;
 }
-h1{
-    text-align:center;
+
+
+/* Center the website heading */
+h1 {
+    text-align: center;
 }
-.navbar ul{
-    list-style:none;
-    background-color:grey;
-    padding:0px;
-    margin:0px;
-    overflow:hidden;
+
+
+/* ================================================== */
+/* 2. NAVIGATION BAR */
+/* ================================================== */
+
+
+/* Style the unordered list inside the navbar */
+.navbar ul {
+
+    /* Remove default list bullets */
+    list-style: none;
+
+    /* Set navbar background color */
+    background-color: grey;
+
+    /* Remove default list padding and margin */
+    padding: 0px;
+    margin: 0px;
+
+    /* Contain floated list items */
+    overflow: hidden;
 }
-.navbar a{
-    color:white;
-    text-decoration:none;
+
+
+/* Style the navigation links */
+.navbar a {
+
+    color: white;
+
+    /* Remove default link underline */
+    text-decoration: none;
+
+    /* Add spacing inside each navigation link */
     padding: 15px;
-    display:block;
-    text-align:center;
+
+    /* Make the entire link area clickable */
+    display: block;
+
+    /* Center the link text */
+    text-align: center;
 }
-.navbar a:hover{
+
+
+/* Change link background when hovered */
+.navbar a:hover {
+
     background-color: rgb(73, 72, 72);
 
 }
-.navbar li{
-    float:left;
+
+
+/* ================================================== */
+/* 3. HORIZONTAL NAVIGATION */
+/* ================================================== */
+
+
+/* Arrange list items horizontally */
+.navbar li {
+
+    float: left;
+
 }
