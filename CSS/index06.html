@@ -1,50 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>CSS Positioning</title>
+
     <link rel="stylesheet" href="style06.css">
 </head>
+
 <body>
-    <!--position:
-       relative = positioned relative to where it normally sits in document flow
-  fixed = positioned relative to the viewport
-  absolute = positioned relative to nearest positioned ancestor
-  sticky = positioned based on scroll position
-  static = default position for an element -->
+
+    <!-- ================================================== -->
+    <!-- CSS POSITIONING -->
+    <!-- ================================================== -->
+
+    <!--
+        The position property controls how an element
+        is placed on a webpage.
+
+        1. static   = Default positioning.
+        2. relative = Positioned relative to its normal position.
+        3. absolute = Positioned relative to its nearest
+                      positioned ancestor.
+        4. fixed    = Positioned relative to the viewport.
+        5. sticky   = Behaves normally until a scroll
+                      position is reached, then sticks.
+    -->
+
+
+    <!-- ================================================== -->
+    <!-- 1. RELATIVE POSITIONING -->
+    <!-- ================================================== -->
 
     <div id="box1"></div>
+
+
+    <!-- ================================================== -->
+    <!-- 2. FIXED POSITIONING -->
+    <!-- ================================================== -->
+
     <div id="box2"></div>
+
+
+    <!-- ================================================== -->
+    <!-- 3. RELATIVE + ABSOLUTE POSITIONING -->
+    <!-- ================================================== -->
+
+    <!-- Parent element: relative -->
     <div id="box3">
+
+        <!-- Child element: absolute -->
         <div id="box3_1"></div>
+
     </div>
+
+
+    <!-- ================================================== -->
+    <!-- 4. STICKY + ABSOLUTE POSITIONING -->
+    <!-- ================================================== -->
+
+    <!-- Parent element: sticky -->
     <div id="box4">
+
+        <!-- Child element: absolute -->
         <div id="box4_1"></div>
+
     </div>
+
+
+    <!-- ================================================== -->
+    <!-- 5. STICKY + STATIC POSITIONING -->
+    <!-- ================================================== -->
+
+    <!-- Parent element: sticky -->
     <div id="box5">
+
+        <!-- Child element: static -->
         <div id="box5_1"></div>
+
     </div>
+
+
+    <!-- ================================================== -->
+    <!-- PARAGRAPHS TO DEMONSTRATE SCROLLING -->
+    <!-- ================================================== -->
+
+    <!--
+        These paragraphs create enough page content
+        to demonstrate fixed and sticky positioning
+        while scrolling.
+    -->
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quo consectetur eveniet qui, natus id dolor assumenda numquam nam. Doloremque adipisci, perferendis eaque ipsa asperiores vero consectetur. Culpa repellendus nobis officia!</p>
+
 </body>
 </html>

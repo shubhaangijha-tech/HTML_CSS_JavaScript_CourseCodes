@@ -1,63 +1,129 @@
-#box1{
-    width:200px;
-    height:200px;
+/* ================================================== */
+/* 1. RELATIVE POSITIONING */
+/* ================================================== */
+
+#box1 {
+    width: 200px;
+    height: 200px;
     background-color: aqua;
+
+    /* Element remains in the normal document flow.
+       top, left, right and bottom can shift it
+       relative to its original position. */
+    position: relative;
+}
+
+
+/* ================================================== */
+/* 2. FIXED POSITIONING */
+/* ================================================== */
+
+#box2 {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+
+    /* Element is positioned relative to the viewport.
+       It stays in the same place even while scrolling. */
+    position: fixed;
+
+    left: 0px;
+    bottom: 0px;
+}
+
+
+/* ================================================== */
+/* 3. RELATIVE PARENT + ABSOLUTE CHILD */
+/* ================================================== */
+
+#box3 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(183, 26, 160);
+
+    /* Establishes the positioning reference
+       for its absolutely positioned child. */
     position: relative;
 
+    /* Moves the parent 20px from its original position. */
+    top: 20px;
+    left: 20px;
 }
-#box2{
-    width:200px;
-    height:200px;
-    background-color: yellow;
-    position: fixed;
-    left:0px;
-    bottom:0px;
-}
-#box3{
-    width:200px;
-    height:200px;
-    background-color: yellow;
-    position: relative;
-    top:20px;
-    left:20px;
-}
-#box3_1{
+
+
+#box3_1 {
     width: 100px;
-    height:100px;
+    height: 100px;
     background-color: red;
+
+    /* Positioned relative to the nearest positioned ancestor:
+       #box3 in this example. */
     position: absolute;
-    top:50px;
-    left:50px;
+
+    top: 50px;
+    left: 50px;
 }
-#box4{
-    width:200px;
-    height:200px;
+
+
+/* ================================================== */
+/* 4. STICKY PARENT + ABSOLUTE CHILD */
+/* ================================================== */
+
+#box4 {
+    width: 200px;
+    height: 200px;
     background-color: greenyellow;
+
+    /* Behaves like a normal element initially.
+       Sticks to the top when scrolling reaches it. */
     position: sticky;
-    top:0px;
-    left:100px;
+
+    top: 0px;
+    left: 100px;
 }
-#box4_1{
+
+
+#box4_1 {
     width: 100px;
-    height:100px;
+    height: 100px;
     background-color: red;
+
+    /* Positioned relative to the nearest positioned ancestor:
+       #box4 in this example. */
     position: absolute;
-    top:50px;
-    left:50px;
+
+    top: 50px;
+    left: 50px;
 }
-#box5{
-    width:200px;
-    height:200px;
+
+
+/* ================================================== */
+/* 5. STICKY PARENT + STATIC CHILD */
+/* ================================================== */
+
+#box5 {
+    width: 200px;
+    height: 200px;
     background-color: plum;
+
+    /* Sticky positioning: sticks to the top
+       when the scrolling condition is reached. */
     position: sticky;
-    top:0px;
-    left:0px;
+
+    top: 0px;
+    left: 0px;
 }
-#box5_1{
+
+
+#box5_1 {
     width: 100px;
-    height:100px;
+    height: 100px;
     background-color: red;
+
+    /* Static is the default positioning behaviour.
+       top and left do not affect static elements. */
     position: static;
-    top:50px;
-    left:50px;
+
+    top: 50px;
+    left: 50px;
 }
