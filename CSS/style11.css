@@ -1,31 +1,65 @@
-.container{
-    display:flex;
-    border:10px solid black;
-    height:90vh;
-    flex-direction:row-reverse;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
-    align-content:flex-start;
-    column-gap:1em;
+/* ================================================== */
+/* FLEXBOX CONTAINER */
+/* ================================================== */
+
+.container {
+    display: flex;
+
+    border: 10px solid black;
+    height: 90vh;
+
+    /* Direction of flex items */
+    flex-direction: row-reverse;
+
+    /* Horizontal distribution */
+    justify-content: space-between;
+
+    /* Alignment along the cross axis */
+    align-items: center;
+
+    /* Allows items to move to the next line */
+    flex-wrap: wrap;
+
+    /* Controls spacing between wrapped rows */
+    align-content: flex-start;
+
+    /* Space between columns and rows */
+    column-gap: 1em;
     row-gap: 1em;
 }
-.box{
-    width:150px;
+
+
+/* ================================================== */
+/* COMMON BOX STYLING */
+/* ================================================== */
+
+.box {
+    width: 150px;
     height: 150px;
+
     font-size: 8em;
-    text-align:center;
-    border-radius:15px;
+    text-align: center;
+
+    border-radius: 15px;
 }
-#box1{
+
+
+/* ================================================== */
+/* INDIVIDUAL BOX COLORS */
+/* ================================================== */
+
+#box1 {
     background-color: rgb(109, 109, 198);
 }
-#box2{
+
+#box2 {
     background-color: rgb(109, 198, 146);
 }
-#box3{
+
+#box3 {
     background-color: rgb(217, 239, 135);
 }
-#box4{
+
+#box4 {
     background-color: rgb(243, 156, 219);
 }
