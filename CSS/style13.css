@@ -1,0 +1,49 @@
+#box{
+    width:250px;
+    height:250px;
+    background-color: chartreuse;
+    font-size: 13em;
+    text-align: center;
+
+    animation-name: colorChange;
+    animation-duration: 2s;
+    /* animation-direction: alternate , normal,etc; 
+        animation-timing-function:steps(5),linear*/
+}
+#box:hover{
+    animation-name: glow ;
+    animation-iteration-count: infinite;
+    animation-duration: 2s;
+}
+@keyframes slideLeft{
+    from{transform: translateX(100%)}
+}
+@keyframes slideRight{
+    to{transform: translateX(100%)}
+}
+@keyframes slideUp{
+    from{transform: translateY(100%)}
+}
+@keyframes rotate{
+    100%{transform: rotateX(360deg)}
+}
+@keyframes rotate01{
+    50%{transform: rotateZ(360deg)}
+}
+@keyframes grow{
+    100%{transform: scale(2,2)}
+}
+@keyframes fade{
+    50%{opacity:0}
+}
+@keyframes colorChange{
+    0%{background-color: chartreuse;}
+    20%{background-color: rgb(116, 181, 52);}
+    40%{background-color: rgb(189, 255, 123);}
+    60%{background-color: rgb(0, 255, 128);}
+    80%{background-color: rgb(255, 204, 0);}
+    100%{background-color: rgb(255, 132, 0);}
+}
+@keyframes glow{
+    50%{box-shadow: 0px 0px 50px blueviolet;}
+}

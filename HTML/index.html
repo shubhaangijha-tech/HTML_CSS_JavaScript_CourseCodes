@@ -1,324 +1,561 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>My first website</title>
-        <link rel="icon" type="image/jpg" href="favicon_1.jpg">
-    </head>
+<html lang="en">
 
-    <body>
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
 
-        <!-- ================================================== -->
-        <!-- 01. HTML HEADINGS, PARAGRAPHS AND BASIC TAGS       -->
-        <!-- ================================================== -->
+    <!-- Adding a favicon (small icon displayed in the browser tab) -->
+    <link rel="icon" type="image/jpg" href="favicon_1.jpg">
+</head>
 
-        <h1>
-            Hello from Ahmya!!
-        </h1>
+<body>
 
-        <hr>
+    <!-- ================================================== -->
+    <!-- 01. HTML HEADINGS, PARAGRAPHS AND BASIC TAGS       -->
+    <!-- ================================================== -->
 
-        <h2> this is h2 heading</h2>
-        <h3>h3 heading</h3>
+    <!-- HTML headings range from h1 (largest) to h6 (smallest) -->
 
-        <br><p>this is a break tag</p>
+    <h1>
+        Hello from Ahmya!!
+    </h1>
 
-        <p>PARAGRAPH tags -- some text goes here. some contents lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <!-- Horizontal rule: creates a horizontal line -->
+    <hr>
 
-        <!-- This is a comment -->
+    <h2>This is h2 heading</h2>
+    <h3>This is h3 heading</h3>
 
+    <!-- br: inserts a line break -->
+    <br>
+    <p>This is an example of a break tag.</p>
 
-        <!-- ================================================== -->
-        <!-- 02. HYPERLINKS - ANCHOR TAG                         -->
-        <!-- ================================================== -->
+    <!-- p: defines a paragraph -->
+    <p>
+        PARAGRAPH tags -- some text goes here.
+        Some contents lorem ipsum dolor sit amet,
+        consectetur adipiscing elit.
+    </p>
 
-        <a href="lyrics.html" target="_blank" title="for song">
-            click me example for hyperlink to open in new tab.. any html page or website can be linked using anchor tag
-        </a>
-
-        <br><br>
-
-        <a href="https://www.google.com" target="_blank" title="goes to google">
-            click for google
-        </a>
-
-        <br><br>
-
-        <a href="mailto:example@example.com" title="Send an email">
-            click for email
-        </a>
-
-        <br><br>
+    <!-- HTML comments are not displayed on the webpage -->
 
 
-        <!-- ================================================== -->
-        <!-- 03. IMAGES                                          -->
-        <!-- ================================================== -->
+    <!-- ================================================== -->
+    <!-- 02. HYPERLINKS - ANCHOR TAG                         -->
+    <!-- ================================================== -->
 
-        <img src="img1.jpg" alt="My Image"height="200"width="200">
+    <!-- a: creates a hyperlink
+         href: specifies the destination
+         target="_blank": opens the link in a new tab
+         title: displays additional information on hover -->
 
-        <h3>woof woof :)) you can also include gif in img tags </h3>
+    <a href="lyrics.html" target="_blank" title="For song">
+        Click me example for hyperlink to open in a new tab.
+        Any HTML page or website can be linked using the anchor tag.
+    </a>
 
+    <br><br>
 
-        <!-- ================================================== -->
-        <!-- 04. TEXT FORMATTING TAGS                             -->
-        <!-- ================================================== -->
+    <!-- Linking to an external website -->
 
-        <p>
-            <b>bold text</b>
-            <i>italic text</i>
-            <u>underlined text<big>big text</big></u>
-        </p>
+    <a href="https://www.google.com" target="_blank" title="Goes to Google">
+        Click for Google
+    </a>
 
-        <p>
-            <sub>subscript text</sub>
-            <sup>superscript text</sup>
-            <tt>monospaced text</tt>
-        </p>
+    <br><br>
 
-        <p>
-            <mark style="background-color: green;">highlighted text</mark>
-        </p>
+    <!-- mailto: opens the default email application -->
 
+    <a href="mailto:example@example.com" title="Send an email">
+        Click for email
+    </a>
 
-        <!-- ================================================== -->
-        <!-- 05. SPAN AND DIV                                     -->
-        <!-- ================================================== -->
-
-        <h1>
-            <span style="background-color: yellow;">This is a span title</span>
-        </h1>
-
-        <p>span is used to group inline elements</p>
-
-        <h1>
-            <div style="background-color: lightgray;">This is a div title</div>
-        </h1>
-
-        <p>div is used to group block elements</p>
-
-        <p>
-            lorem ipsum dolor sit amet,
-            <span style="background-color: lightblue;">consectetur adipiscing elit</span>.
-            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-            lorem ipsum dolor sit amet,
-            <div style="background-color: lightgray;">consectetur adipiscing elit</div>.
-            Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-        </p>
-
-        <br><br>
+    <br><br>
 
 
-        <!-- ================================================== -->
-        <!-- 06. LISTS                                           -->
-        <!-- ================================================== -->
+    <!-- ================================================== -->
+    <!-- 03. IMAGES                                          -->
+    <!-- ================================================== -->
 
-        <h1>LISTS</h1>
+    <!-- img: displays an image
+         src: specifies the image location
+         alt: alternative text if the image cannot load
+         height and width: specify image dimensions -->
 
-        <!-- 6.1 Unordered Lists -->
+    <img src="img1.jpg" alt="My Image" height="200" width="200">
 
-        <h4>unordered lists</h4>
+    <h3>
+        Woof woof :)) You can also include GIFs in img tags.
+    </h3>
+
+
+    <!-- ================================================== -->
+    <!-- 04. TEXT FORMATTING TAGS                            -->
+    <!-- ================================================== -->
+
+    <!-- Different tags are used to format text -->
+
+    <p>
+        <b>Bold text</b>
+        <i>Italic text</i>
+        <u>Underlined text</u>
+        <big>Big text</big>
+    </p>
+
+    <p>
+        <sub>Subscript text</sub>
+        <sup>Superscript text</sup>
+        <tt>Monospaced text</tt>
+    </p>
+
+    <!-- mark: highlights text -->
+
+    <p>
+        <mark style="background-color: green;">
+            Highlighted text
+        </mark>
+    </p>
+
+
+    <!-- ================================================== -->
+    <!-- 05. SPAN AND DIV                                    -->
+    <!-- ================================================== -->
+
+    <!-- span: groups inline elements
+         It does not start on a new line by default -->
+
+    <h1>
+        <span style="background-color: yellow;">
+            This is a span title
+        </span>
+    </h1>
+
+    <p>Span is used to group inline elements.</p>
+
+
+    <!-- div: groups block-level elements
+         It starts on a new line by default -->
+
+    <h1>
+        <div style="background-color: lightgray;">
+            This is a div title
+        </div>
+    </h1>
+
+    <p>Div is used to group block elements.</p>
+
+
+    <!-- Comparing span and div inside text -->
+
+    <p>
+        Lorem ipsum dolor sit amet,
+        <span style="background-color: lightblue;">
+            consectetur adipiscing elit
+        </span>.
+        Sed do eiusmod tempor incididunt ut labore et dolore
+        magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat. Duis aute irure dolor in reprehenderit
+        in voluptate velit esse cillum dolore eu fugiat nulla
+        pariatur.
+    </p>
+
+    <p>
+        Lorem ipsum dolor sit amet,
+        <div style="background-color: lightgray;">
+            consectetur adipiscing elit
+        </div>.
+        Sed do eiusmod tempor incididunt ut labore et dolore
+        magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea
+        commodo consequat. Duis aute irure dolor in reprehenderit
+        in voluptate velit esse cillum dolore eu fugiat nulla
+        pariatur.
+    </p>
+
+    <br><br>
+
+
+    <!-- ================================================== -->
+    <!-- 06. LISTS                                           -->
+    <!-- ================================================== -->
+
+    <h1>LISTS</h1>
+
+
+    <!-- 6.1 UNORDERED LISTS -->
+    <!-- ul: creates a bulleted list
+         li: defines an individual list item -->
+
+    <h4>Unordered Lists</h4>
+
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+
+        <!-- Nested unordered list -->
 
         <ul>
-            <li>item 1</li>
-            <li>item 2</li>
-            <li>item 3</li>
-
-            <ul>
-                <li>nested unordered list item</li>
-            </ul>
+            <li>Nested unordered list item</li>
         </ul>
+    </ul>
 
 
-        <!-- 6.2 Ordered Lists -->
+    <!-- 6.2 ORDERED LISTS -->
+    <!-- ol: creates a numbered list -->
 
-        <h4>ordered lists</h4>
+    <h4>Ordered Lists</h4>
+
+    <ol>
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+
+        <!-- Nested ordered list -->
 
         <ol>
-            <li>item 1</li>
-            <li>item 2</li>
-            <li>item 3</li>
-
-            <ol>
-                <li>nested ordered list item</li>
-            </ol>
+            <li>Nested ordered list item</li>
         </ol>
+    </ol>
 
 
-        <!-- 6.3 Description Lists -->
+    <!-- 6.3 DESCRIPTION LISTS -->
+    <!-- dl: description list
+         dt: description term
+         dd: description/details of the term -->
 
-        <h4>description lists "dt" and "dd" tags and a bit of css</h4>
+    <h4>Description Lists (dt and dd tags) with a bit of CSS</h4>
 
-        <dl style="background-color: aquamarine;border: 2px solid black;">
-            <dt>dragon</dt>
-            <dd>mythical creature</dd>
+    <dl style="background-color: aquamarine; border: 2px solid black;">
 
-            <dt>vampire</dt>
-            <dd>feeds on blood</dd>
-        </dl>
+        <dt>Dragon</dt>
+        <dd>Mythical creature</dd>
 
-        <br><br>
+        <dt>Vampire</dt>
+        <dd>Feeds on blood</dd>
 
+    </dl>
 
-        <!-- ================================================== -->
-        <!-- 07. TABLES                                          -->
-        <!-- ================================================== -->
-
-        <h1>TABLES tr,th,td tags</h1>
-
-        <h3>Store hours</h3>
-
-        <table border="3" cellpadding="0" cellspacing="0">
-
-            <tr>
-                <th width="100">Mon</th>
-                <th width="100">Tue</th>
-                <th width="100">Wed</th>
-                <th width="100">Thu</th>
-                <th width="100">Fri</th>
-                <th width="100">Sat</th>
-                <th width="100">Sun</th>
-            </tr>
-
-            <tr align="center">
-                <td>closed</td>
-                <td>9 to 5</td>
-                <td>9 to 5</td>
-                <td>9 to 5</td>
-                <td>9 to 5</td>
-                <td>9 to 5</td>
-                <td>10 to 2</td>
-            </tr>
-
-        </table>
-
-        <br><br>
+    <br><br>
 
 
-        <!-- ================================================== -->
-        <!-- 08. BUTTONS                                         -->
-        <!-- ================================================== -->
+    <!-- ================================================== -->
+    <!-- 07. TABLES                                          -->
+    <!-- ================================================== -->
 
-        <h1>BUTTONS</h1>
+    <!-- tr: table row
+         th: table heading
+         td: table data -->
 
-        <!-- 8.1 Button with Hyperlink -->
+    <h1>TABLES (tr, th, td tags)</h1>
 
-        <a href="https://google.com" target="_blank">
-            <button style="font-size: 25px; color: blue;background-color: lightgray;border-radius: 10px;">
-                Click me!
-            </button>
-        </a>
+    <h3>Store Hours</h3>
 
-        <br><br>
+    <table border="3" cellpadding="0" cellspacing="0">
 
-        <!-- 8.2 Button with JavaScript Function -->
+        <!-- First row: table headings -->
 
-        <button onclick="doSmtg()" style="font-size: 25px; color: white;background-color: lightseagreen;border-radius: 10px;">
+        <tr>
+            <th width="100">Mon</th>
+            <th width="100">Tue</th>
+            <th width="100">Wed</th>
+            <th width="100">Thu</th>
+            <th width="100">Fri</th>
+            <th width="100">Sat</th>
+            <th width="100">Sun</th>
+        </tr>
+
+        <!-- Second row: table data
+             align="center" centers the contents -->
+
+        <tr align="center">
+            <td>Closed</td>
+            <td>9 to 5</td>
+            <td>9 to 5</td>
+            <td>9 to 5</td>
+            <td>9 to 5</td>
+            <td>9 to 5</td>
+            <td>10 to 2</td>
+        </tr>
+
+    </table>
+
+    <br><br>
+
+
+    <!-- ================================================== -->
+    <!-- 08. BUTTONS                                         -->
+    <!-- ================================================== -->
+
+    <h1>BUTTONS</h1>
+
+
+    <!-- 8.1 BUTTON WITH HYPERLINK -->
+    <!-- Clicking the button opens Google in a new tab -->
+
+    <a href="https://google.com" target="_blank">
+
+        <button style="
+            font-size: 25px;
+            color: blue;
+            background-color: lightgray;
+            border-radius: 10px;
+        ">
             Click me!
         </button>
 
-        <p id="lorem-ipsum">lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </a>
 
-        <script>
-            function doSmtg(){
-                document.getElementById("lorem-ipsum").innerHTML = "you clicked the button!";
-            }
-        </script>
-
-        <br><br>
+    <br><br>
 
 
-        <!-- ================================================== -->
-        <!-- 09. FORMS                                           -->
-        <!-- ================================================== -->
+    <!-- 8.2 BUTTON WITH JAVASCRIPT FUNCTION -->
+    <!-- onclick: executes a JavaScript function when clicked -->
 
-        <h1>FORMS</h1>
+    <button
+        onclick="doSmtg()"
+        style="
+            font-size: 25px;
+            color: white;
+            background-color: lightseagreen;
+            border-radius: 10px;
+        "
+    >
+        Click me!
+    </button>
 
-        <form action="index.php" method="post" enctype="multipart/form-data">
+    <p id="lorem-ipsum">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    </p>
 
-            <!-- 9.1 Text Input -->
+    <script>
 
-            <label>username:</label>
-            <input type="text" name="username" placeholder="Enter your username" minlength="2" maxlength="10" required>
+        // This function changes the paragraph text when the button is clicked.
 
-            <br><label>password:</label>
-            <input type="password" name="password" placeholder="Enter your password" minlength="6" maxlength="20" required>
+        function doSmtg() {
 
-            <br><label>email:</label>
-            <input type="email" name="email" placeholder="Enter your email" required>
+            // getElementById() selects an HTML element using its ID.
+            // innerHTML changes the content inside that element.
 
-            <br><label>phone number:</label>
-            <input type="tel" name="phone" placeholder="123-456-7890" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required>
+            document.getElementById("lorem-ipsum").innerHTML =
+                "You clicked the button!";
 
+        }
 
-            <!-- 9.2 Date and Number Inputs -->
+    </script>
 
-            <br><label>date:</label>
-            <input type="date" name="date" required>
-
-            <br><label>quantity:</label>
-            <input type="number" id="number" min="0" max="99">
-
-
-            <!-- 9.3 Radio Buttons -->
-
-            <br><!-- for one radio button selection you need to use name="title" -->
-
-            <label for="title">title:</label>
-
-            <label for="Ms">Ms</label>
-            <input type="radio" id="Ms" name="title" value="Ms">
-
-            <label for="Mr">Mr</label>
-            <input type="radio" id="Mr" name="title" value="Mr">
-
-            <br>
+    <br><br>
 
 
-            <!-- 9.4 Dropdown / Select -->
+    <!-- ================================================== -->
+    <!-- 09. FORMS                                           -->
+    <!-- ================================================== -->
 
-            <label for="payment">payment method:</label>
+    <h1>FORMS</h1>
 
-            <select>
-                <option value="visa">Visa</option>
-                <option value="mastercard">Mastercard</option>
-                <option value="paypal">PayPal</option>
-            </select>
+    <!-- form: collects user input
+         action: specifies where the form data is sent
+         method="post": sends data using the POST method
+         enctype="multipart/form-data": allows file uploads -->
 
-            <br>
-
-
-            <!-- 9.5 Checkbox -->
-
-            <label for="subscribe">Subscribe to newsletter:</label>
-            <input type="checkbox" id="subscribe" name="subscribe">
-
-            <br>
+    <form action="index.php" method="post" enctype="multipart/form-data">
 
 
-            <!-- 9.6 Textarea -->
+        <!-- 9.1 TEXT INPUTS -->
 
-            <label for="comment">Comment:</label>
-            <textarea id="comment" name="comment" rows="4" cols="50"></textarea>
+        <!-- Text input: accepts normal text -->
 
-            <br>
+        <label for="username">Username:</label>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Enter your username"
+            minlength="2"
+            maxlength="10"
+            required
+        >
+
+        <br>
+
+        <!-- Password input: hides the entered characters -->
+
+        <label for="password">Password:</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            minlength="6"
+            maxlength="20"
+            required
+        >
+
+        <br>
+
+        <!-- Email input: accepts email addresses -->
+
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <br>
+
+        <!-- Telephone input with a specific pattern -->
+
+        <label for="phone">Phone number:</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="123-456-7890"
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            required
+        >
 
 
-            <!-- 9.7 File Upload -->
+        <!-- 9.2 DATE AND NUMBER INPUTS -->
 
-            <label for="file">Upload a file:</label>
-            <input type="file" id="file" accept="image/png,image/jpeg">
+        <br>
 
-            <br>
+        <!-- Date input: allows the user to select a date -->
+
+        <label for="date">Date:</label>
+        <input
+            type="date"
+            id="date"
+            name="date"
+            required
+        >
+
+        <br>
+
+        <!-- Number input with minimum and maximum values -->
+
+        <label for="number">Quantity:</label>
+        <input
+            type="number"
+            id="number"
+            name="quantity"
+            min="0"
+            max="99"
+        >
 
 
-            <!-- 9.8 Reset and Submit Buttons -->
+        <!-- 9.3 RADIO BUTTONS -->
 
-            <br>
-            <input type="reset">
-            <input type="submit" value="Submit">
+        <br>
 
-        </form>
+        <!-- Radio buttons with the same name allow only one selection -->
 
-    </body>
+        <label>Title:</label>
+
+        <label for="Ms">Ms</label>
+        <input
+            type="radio"
+            id="Ms"
+            name="title"
+            value="Ms"
+        >
+
+        <label for="Mr">Mr</label>
+        <input
+            type="radio"
+            id="Mr"
+            name="title"
+            value="Mr"
+        >
+
+        <br>
+
+
+        <!-- 9.4 DROPDOWN / SELECT -->
+
+        <!-- select: creates a dropdown menu
+             option: defines an available choice -->
+
+        <label for="payment">Payment method:</label>
+
+        <select id="payment" name="payment">
+            <option value="visa">Visa</option>
+            <option value="mastercard">Mastercard</option>
+            <option value="paypal">PayPal</option>
+        </select>
+
+        <br>
+
+
+        <!-- 9.5 CHECKBOX -->
+
+        <!-- Checkbox allows the user to select or deselect an option -->
+
+        <label for="subscribe">
+            Subscribe to newsletter:
+        </label>
+
+        <input
+            type="checkbox"
+            id="subscribe"
+            name="subscribe"
+        >
+
+        <br>
+
+
+        <!-- 9.6 TEXTAREA -->
+
+        <!-- textarea: accepts multiple lines of text
+             rows: specifies the visible number of rows
+             cols: specifies the visible number of columns -->
+
+        <label for="comment">Comment:</label>
+
+        <textarea
+            id="comment"
+            name="comment"
+            rows="4"
+            cols="50"
+        ></textarea>
+
+        <br>
+
+
+        <!-- 9.7 FILE UPLOAD -->
+
+        <!-- file: allows the user to select a file
+             accept: specifies the allowed file types -->
+
+        <label for="file">Upload a file:</label>
+
+        <input
+            type="file"
+            id="file"
+            name="file"
+            accept="image/png, image/jpeg"
+        >
+
+        <br>
+
+
+        <!-- 9.8 RESET AND SUBMIT BUTTONS -->
+
+        <!-- Reset: clears the form inputs
+             Submit: submits the form data -->
+
+        <br>
+
+        <input type="reset">
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
 </html>

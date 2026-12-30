@@ -1,7 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>HTML-Semantic Elements</title>
+    <meta charset="UTF-8">
+    <title>HTML - Semantic Elements</title>
 </head>
 
 <body>
@@ -10,22 +12,32 @@
     <!-- 01. INTRODUCTION TO SEMANTIC HTML                   -->
     <!-- ================================================== -->
 
-    <h2>headers and footers are both semantic tags</h2>
+    <!-- Semantic elements clearly describe the purpose
+         and meaning of different sections of a webpage.
+
+         Examples: header, main, footer -->
+
+    <h2>Headers and footers are both semantic tags.</h2>
 
 
     <!-- ================================================== -->
     <!-- 02. HEADER TAG                                      -->
     <!-- ================================================== -->
 
+    <!-- header: represents introductory content or
+         navigation links for a webpage or section -->
+
     <header style="background-color: lightgray;">
 
-        <h1>Welcome to SJHA </h1>
+        <h1>Welcome to SJHA</h1>
 
         <!-- Navigation Links -->
 
-        <a href="">Home</a>
-        <a href="">About</a>
-        <a href="">Contact</a>
+        <nav>
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </nav>
 
         <hr>
 
@@ -36,14 +48,33 @@
     <!-- 03. MAIN TAG                                        -->
     <!-- ================================================== -->
 
+    <!-- main: contains the primary content of the webpage.
+         There should generally be one main element per page. -->
+
     <main>
 
-        <h4>check out this cool dog</h4>
+        <h4>Check out this cool dog</h4>
 
-        <img src="img1.jpg" alt="My Image" height="200" width="200">
+        <!-- Displaying an image -->
+
+        <img
+            src="img1.jpg"
+            alt="My Image"
+            height="200"
+            width="200"
+        >
+
+        <!-- Main webpage content -->
 
         <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Sed do eiusmod tempor incididunt ut labore et dolore magna
+            aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+            ullamco laboris nisi ut aliquip ex ea commodo consequat.
+            Duis aute irure dolor in reprehenderit in voluptate velit
+            esse cillum dolore eu fugiat nulla pariatur. Excepteur
+            sint occaecat cupidatat non proident, sunt in culpa qui
+            officia deserunt mollit anim id est laborum.
         </p>
 
     </main>
@@ -53,9 +84,16 @@
     <!-- 04. FOOTER TAG                                      -->
     <!-- ================================================== -->
 
+    <!-- footer: contains information about the webpage or
+         section, such as copyright details and social links -->
+
     <footer style="background-color: aquamarine;">
 
-        <h4>Follow us on social media!</h4><br>
+        <h4>Follow us on social media!</h4>
+
+        <br>
+
+        <!-- &copy; displays the copyright symbol (©) -->
 
         &copy; 2024 SJHA. All rights reserved.
 
