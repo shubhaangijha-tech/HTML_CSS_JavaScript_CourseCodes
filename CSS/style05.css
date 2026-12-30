@@ -1,27 +1,139 @@
-*{
-     box-sizing:border-box;
+/* ================================================== */
+/* 01. UNIVERSAL SELECTOR - BOX SIZING                  */
+/* ================================================== */
+
+/* The universal selector (*) selects ALL HTML elements.
+
+   box-sizing: border-box changes how width and height
+   are calculated.
+
+   DEFAULT BOX MODEL (content-box):
+   Total width = content + padding + border.
+
+   WITH border-box:
+   Total width = specified width, including padding
+                 and border.
+
+   This makes it easier to control element dimensions. */
+
+* {
+    box-sizing: border-box;
 }
-.box{
+
+
+/* ================================================== */
+/* 02. FIRST SET OF BOXES - WIDTH AND HEIGHT           */
+/* ================================================== */
+
+/* CLASS SELECTOR: .box
+
+   background-color: sets the background colour.
+   border: adds a border around the box.
+   padding: creates space between the content and border.
+
+   height: auto
+   Allows the box height to adjust according to its content.
+
+   width: 50%
+   Makes each box occupy 50% of its parent's width.
+
+   float: left
+   Moves the boxes towards the left, allowing them
+   to appear beside each other.
+
+   min-height: 75%
+   Specifies the minimum height the box should have.
+
+   The box can grow beyond this height if its content
+   requires more space. */
+
+.box {
     background-color: antiquewhite;
+
     border: 2px solid;
-    padding:25px;
-    height:auto;
-    width:50%;
-    float:left;
-    min-height:75%;
+
+    padding: 25px;
+
+    height: auto;
+    width: 50%;
+
+    float: left;
+
+    min-height: 75%;
 }
-.container{
+
+
+/* ================================================== */
+/* 03. CONTAINER - VIEWPORT HEIGHT                      */
+/* ================================================== */
+
+/* CLASS SELECTOR: .container
+
+   background-color: grey
+   Sets the container's background colour.
+
+   height: 100vh
+   Makes the container's height equal to the
+   height of the browser's viewport.
+
+   VIEWPORT:
+   The visible area of the browser window.
+
+   100vh = 100% of viewport height.
+
+   This is useful when creating sections that
+   occupy the entire visible screen. */
+
+.container {
     background-color: grey;
+
     height: 100vh;
 }
-.box1{
+
+
+/* ================================================== */
+/* 04. SECOND SET OF BOXES - MIN AND MAX DIMENSIONS    */
+/* ================================================== */
+
+/* CLASS SELECTOR: .box1
+
+   These boxes demonstrate additional dimension controls.
+
+   width: 50%
+   Sets the width to 50% of the parent container.
+
+   max-width: 75%
+   Prevents the box from becoming wider than 75%
+   of its containing block.
+
+   min-height: 25%
+   Prevents the box from becoming shorter than
+   25% of its containing block's height, when that
+   containing height can be resolved.
+
+   height: auto
+   Allows the height to adjust according to content.
+
+   float: left
+   Positions the boxes alongside each other.
+
+   text-align: center
+   Centres the text horizontally inside the box. */
+
+.box1 {
     background-color: aliceblue;
+
     border: 2px solid;
-    padding:25px;
-    height:auto;
-    width:50%;
-    float:left;
-    text-align:centre;
+
+    padding: 25px;
+
+    height: auto;
+    width: 50%;
+
+    float: left;
+
+    text-align: center;
+
     max-width: 75%;
-    min-height:25%
+    min-height: 25%;
 }
