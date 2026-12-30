@@ -1,31 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Combinators</title>
+
+    <title>CSS Combinators and Pseudo-selectors</title>
+
     <link rel="stylesheet" href="style07.css">
 </head>
+
 <body>
-    <!--combinators = explains the relationship between listed selectors
-      = descendant 
-    >=child
-    ~ = genearal sibling
-    + = adjacent sibling 
-    eg   div > p -->
+
+    <!-- ================================================== -->
+    <!-- 1. CSS COMBINATORS -->
+    <!-- ================================================== -->
+
     <h2>Combinators</h2>
+
+    <!--
+        Combinators explain the relationship
+        between two or more selectors.
+
+        1. Descendant      = space
+        2. Child           = >
+        3. General sibling = ~
+        4. Adjacent sibling= +
+    -->
+
     <div id="container">
+
         <p>This is #1</p>
+
         <p>This is #2</p>
+
+        <!-- Nested div -->
         <div>
             <p>This is #3</p>
         </div>
+
     </div>
+
+    <!-- These paragraphs are outside #container -->
     <p>This is #4</p>
     <p>This is #5</p>
+
     <hr>
-    <h2>Pseudo-classes -- hover,active,visited </h2>
+
+
+    <!-- ================================================== -->
+    <!-- 2. CSS PSEUDO-CLASSES -->
+    <!-- ================================================== -->
+
+    <h2>Pseudo-classes — hover, active, visited</h2>
+
+    <!-- Anchor element to demonstrate link states -->
     <a href="https://www.google.com">Google</a>
+
+
+    <!-- List to demonstrate hover and nth-child selectors -->
     <ul>
         <li>item 1</li>
         <li>item 2</li>
@@ -38,18 +71,50 @@
         <li>item 9</li>
         <li>item 10</li>
     </ul>
-    <div id="greeting">Hover here
+
+
+    <!-- Hidden paragraph appears when the parent is hovered -->
+    <div id="greeting">
+
+        Hover here
+
         <p>Hello</p>
+
     </div>
+
     <hr>
-    <h2>Pseudo-elements </h2>
-    <!--selector::pseudo-element-->
+
+
+    <!-- ================================================== -->
+    <!-- 3. CSS PSEUDO-ELEMENTS -->
+    <!-- ================================================== -->
+
+    <h2>Pseudo-elements</h2>
+
+    <!--
+        Syntax:
+        selector::pseudo-element
+
+        Pseudo-elements style a specific part
+        of an element or insert generated content.
+    -->
+
     <h3>Hello</h3>
-    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta labore illum corrupti repudiandae totam similique, magnam fugit libero vel dolore sit cum maiores perferendis ipsa velit nesciunt sint. Iste, alias.</p>
+
+    <p>
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+        Dicta labore illum corrupti repudiandae totam similique,
+        magnam fugit libero vel dolore sit cum maiores perferendis
+        ipsa velit nesciunt sint. Iste, alias.
+    </p>
+
+
+    <!-- Fruit list to demonstrate before, after and marker -->
     <ul id="fruit">
         <li id="ap">apple</li>
         <li id="or">orange</li>
         <li id="ba">banana</li>
     </ul>
+
 </body>
 </html>

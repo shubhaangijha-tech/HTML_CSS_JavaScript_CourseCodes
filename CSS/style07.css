@@ -1,69 +1,182 @@
-#container{
-    border: 2px solid;
-}
-#container p{ /* 1,2,3 are descendants*/
+/* ================================================== */
+/* 1. CSS COMBINATORS */
+/* ================================================== */
+
+/* Descendant combinator (space)
+   Selects ALL p elements inside #container,
+   including nested descendants. */
+
+#container p {
     background-color: bisque;
 }
-#container > p{ /* 1,2 are direct children*/
+
+
+/* Child combinator (>)
+   Selects only p elements that are
+   DIRECT children of #container. */
+
+#container > p {
     background-color: red;
 }
-#container ~ p{ /* 4,5 are sibling of body*/
+
+
+/* General sibling combinator (~)
+   Selects all p elements that are
+   siblings appearing AFTER #container. */
+
+#container ~ p {
     background-color: burlywood;
 }
-#container + p{ /* 4 is adjacent sibling of container not 5*/
+
+
+/* Adjacent sibling combinator (+)
+   Selects only the FIRST p element
+   immediately following #container. */
+
+#container + p {
     background-color: thistle;
 }
-a:link{
+
+
+/* ================================================== */
+/* 2. CSS PSEUDO-CLASSES */
+/* ================================================== */
+
+
+/* Link pseudo-classes */
+
+/* Unvisited link */
+a:link {
     color: purple;
 }
-a:hover{
-    color:aqua;
-    font-size:medium;
+
+
+/* When the mouse pointer is over the link */
+a:hover {
+    color: aqua;
+    font-size: medium;
 }
-a:active{
-    font-size:medium;
-    color:green;
+
+
+/* While the link is being clicked */
+a:active {
+    font-size: medium;
+    color: green;
 }
-a:visited{
-    color:blue;
+
+
+/* Link that has already been visited */
+a:visited {
+    color: blue;
 }
-li:hover{
+
+
+/* List pseudo-classes */
+
+/* When the mouse pointer is over a list item */
+li:hover {
     background-color: chartreuse;
 }
-li:not(:hover){
+
+
+/* Applies to list items that are NOT being hovered */
+li:not(:hover) {
     background-color: beige;
 }
-li:nth-child(3n+6){
+
+
+/* Selects every 3rd item, starting from item 6.
+
+   3n + 6 gives:
+   6, 9, 12, 15, ...
+*/
+li:nth-child(3n+6) {
     background-color: rgb(197, 180, 213);
 }
-li:nth-child(7n){
+
+
+/* Selects every 7th item.
+
+   7n gives:
+   7, 14, 21, ...
+*/
+li:nth-child(7n) {
     background-color: rgb(180, 200, 213);
 }
-#greeting p{
+
+
+/* Hover interaction with a nested paragraph */
+
+/* Initially hide the paragraph */
+#greeting p {
     background-color: rgb(124, 194, 112);
-    padding:10px;
-    display:none;
+    padding: 10px;
+
+    display: none;
 }
-#greeting:hover p{
-    display:block;
+
+
+/* Display the paragraph when the parent is hovered */
+#greeting:hover p {
+    display: block;
 }
-h3::first-letter{
-    font-size:2em;
-    font-style:italic;
+
+
+/* ================================================== */
+/* 3. CSS PSEUDO-ELEMENTS */
+/* ================================================== */
+
+
+/* first-letter
+   Styles only the first letter of the h3 element. */
+
+h3::first-letter {
+    font-size: 2em;
+    font-style: italic;
 }
-h3+p::first-line{
+
+
+/* first-line
+   Styles the first line of the paragraph
+   immediately following h3. */
+
+h3 + p::first-line {
     background-color: aqua;
 }
-h3+p::selection{
-    color:rgb(192, 99, 99);
+
+
+/* selection
+   Styles the text selected by the user
+   inside the paragraph following h3. */
+
+h3 + p::selection {
+    color: rgb(192, 99, 99);
     background-color: azure;
 }
-#fruit li::before{
-    content:"😊";
+
+
+/* before
+   Inserts content BEFORE the actual text
+   of every li inside #fruit. */
+
+#fruit li::before {
+    content: "😊";
 }
-#ap::after{
-    content:"🍎";
+
+
+/* after
+   Inserts content AFTER the text
+   of the element with id ap. */
+
+#ap::after {
+    content: "🍎";
 }
-#fruit li::marker{
-    content:"❤️";
+
+
+/* marker
+   Changes the bullet/marker of each list item
+   inside #fruit. */
+
+#fruit li::marker {
+    content: "❤️";
 }
