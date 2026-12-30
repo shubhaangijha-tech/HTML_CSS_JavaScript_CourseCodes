@@ -1,13 +1,129 @@
-div{
-    background-color:red;
-    width:100px;
-    height:100px;
+/* ================================================== */
+/* 01. DIV ELEMENT - DISPLAY: INLINE                   */
+/* ================================================== */
+
+/* div is normally a block-level element.
+
+   By default:
+   - It starts on a new line.
+   - It occupies the available width.
+   - Width and height can be specified.
+
+   display: inline changes the div into an inline element.
+
+   What happens here?
+   - The div no longer starts on a new line.
+   - It occupies only the space required by its content.
+   - Width and height are not applied in the usual way.
+
+   This is why the 100px width and height do not
+   produce the expected 100px × 100px box. */
+
+div {
+    background-color: red;
+
+    width: 100px;
+    height: 100px;
+
     display: inline;
+
+    /* visibility controls whether the element is visible.
+       visible is the default value. */
+
     visibility: visible;
 }
-span{
-    background-color:burlywood;
-    width:100px;
-    height:100px;
-    display:inline-block;
+
+
+/* ================================================== */
+/* 02. SPAN ELEMENT - DISPLAY: INLINE-BLOCK            */
+/* ================================================== */
+
+/* span is normally an inline element.
+
+   By default:
+   - It does not start on a new line.
+   - It occupies only the required content space.
+   - Width and height do not work in the usual way.
+
+   display: inline-block combines the behaviour
+   of inline and block elements.
+
+   What happens here?
+   - The span stays on the same line as surrounding content.
+   - Width and height can now be specified.
+   - Background colour fills the specified dimensions. */
+
+span {
+    background-color: burlywood;
+
+    width: 100px;
+    height: 100px;
+
+    display: inline-block;
 }
+
+
+/* ================================================== */
+/* 03. OTHER DISPLAY VALUES TO EXPLORE                 */
+/* ================================================== */
+
+/*
+   BLOCK:
+
+   display: block;
+
+   - Starts on a new line.
+   - Occupies the available width by default.
+   - Width and height can be specified.
+
+
+   NONE:
+
+   display: none;
+
+   - Completely removes the element from the webpage layout.
+   - The element takes up no space.
+   - Surrounding elements behave as if it is not there.
+
+
+   INLINE:
+
+   display: inline;
+
+   - Does not start on a new line.
+   - Takes up only the required content space.
+   - Width and height do not work in the usual way.
+
+
+   INLINE-BLOCK:
+
+   display: inline-block;
+
+   - Does not start on a new line.
+   - Width and height can be specified.
+*/
+
+
+/* ================================================== */
+/* 04. VISIBILITY PROPERTY                             */
+/* ================================================== */
+
+/*
+   visibility: visible;
+
+   - The element is displayed normally.
+
+
+   visibility: hidden;
+
+   - The element becomes invisible.
+   - Its original space is still reserved in the layout.
+
+   IMPORTANT DIFFERENCE:
+
+   display: none;
+   -> Element disappears AND its space is removed.
+
+   visibility: hidden;
+   -> Element disappears BUT its space remains.
+*/

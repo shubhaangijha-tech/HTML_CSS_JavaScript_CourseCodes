@@ -4,41 +4,95 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS — Display Property</title>
 
-    <!-- External CSS -->
+    <title>CSS - Display Property</title>
+
+    <!-- ================================================== -->
+    <!-- 01. EXTERNAL CSS                                    -->
+    <!-- ================================================== -->
+
+    <!-- Linking the external CSS file to this HTML page -->
+
     <link rel="stylesheet" href="style01.css">
 
 </head>
 
 <body>
 
+
     <!-- ================================================== -->
-    <!-- 01. DISPLAY PROPERTY                               -->
+    <!-- 02. INTRODUCTION TO DISPLAY PROPERTY                -->
     <!-- ================================================== -->
 
     <!--
-    display:property specifies how an element should be displayed
+        The display property specifies how an HTML element
+        should behave in the webpage layout.
 
-    block-level elements start on a new line and take up the full width of their container
-    (h1, p, div, section, article, nav, header, footer)
+        There are two common default element behaviours:
 
-    inline elements do not start on a new line and only take up as much width as necessary
-    (span, a, strong, em, img)
+        1. BLOCK-LEVEL ELEMENTS
+
+           - Start on a new line.
+           - Occupy the available width of their container.
+           - Width and height can be specified.
+
+           Examples:
+           h1, p, div, section, article, nav, header, footer.
+
+
+        2. INLINE ELEMENTS
+
+           - Do not start on a new line.
+           - Occupy only the space required by their content.
+           - Width and height generally cannot be applied
+             in the usual way.
+
+           Examples:
+           span, a, strong, em.
+
+           Note: img is an inline-level replaced element.
+           It can have specified width and height.
     -->
 
 
     <!-- ================================================== -->
-    <!-- 02. DISPLAY VALUES                                 -->
+    <!-- 03. DISPLAY VALUES                                  -->
     <!-- ================================================== -->
 
-    <p><u>Display: inline, inline-block, none, block</u></p>
+    <!--
+        The commonly used display values demonstrated here:
+
+        1. inline       - Element stays within the same line.
+        2. inline-block - Stays inline but accepts width and height.
+        3. none         - Element is completely removed from layout.
+        4. block        - Element starts on a new line.
+
+        We will experiment with these properties using
+        div and span elements.
+    -->
+
+    <p>
+        <u>Display: inline, inline-block, none, block</u>
+    </p>
+
+
+    <!-- div is block-level by default.
+         Its display behaviour is changed in style01.css. -->
 
     <div>div</div>
 
+
+    <!-- span is inline by default.
+         Its display behaviour is changed in style01.css. -->
+
     <span>span</span>
 
-    lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.
+
+    <!-- Normal text following the elements -->
+
+    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+    Quisquam, voluptatum.
+
 
 </body>
 </html>
