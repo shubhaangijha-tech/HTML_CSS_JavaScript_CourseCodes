@@ -1,51 +1,122 @@
-.pagination{
+/* ================================================== */
+/* 1. PAGINATION */
+/* ================================================== */
+
+
+/* Align pagination links at the center */
+.pagination {
     text-align: center;
 }
-.pagination a{
-    color:black;
-    text-decoration:none;
-    padding:8px 15px;
-    display:inline-block;
-}
-.pagination a.active{
-    background-color: greenyellow;
-    font-weight:bold;
-    border-radius: 5px;
-}
-.pagination a:hover:not(.active){
-    background-color:rgb(201, 191, 191);
-    border-radius: 5px;
-}
-.dropdown{ 
+
+
+/* Style all anchor links inside pagination */
+.pagination a {
+    color: black;
+
+    /* Remove the default underline from links */
+    text-decoration: none;
+
+    /* Space inside each pagination link */
+    padding: 8px 15px;
+
+    /* Allows padding and dimensions to apply properly */
     display: inline-block;
 }
-.dropdown button{
+
+
+/* Highlight the currently active page */
+.pagination a.active {
+    background-color: greenyellow;
+
+    /* Make the active page number bold */
+    font-weight: bold;
+
+    /* Round the corners */
+    border-radius: 5px;
+}
+
+
+/* Hover effect for links that are NOT active */
+.pagination a:hover:not(.active) {
+    background-color: rgb(201, 191, 191);
+    border-radius: 5px;
+}
+
+
+/* ================================================== */
+/* 2. DROPDOWN MENU */
+/* ================================================== */
+
+
+/* Keep the dropdown container inline */
+.dropdown {
+    display: inline-block;
+
+    /* Allows the dropdown content to be positioned
+       relative to this container. */
+    position: relative;
+}
+
+
+/* Style the dropdown button */
+.dropdown button {
     background-color: aquamarine;
     color: blue;
-    padding:10px 15px;
-    border:none;
-    cursor:pointer;
-}
-.dropdown a{
-    display:block;
-    color:black;
-    text-decoration:none;
-    padding:10px 15px;
-}
-.dropdown .content{
-    display:none;
-    background-color:bisque;
-    positon:absolute;
-    min-width:100px;
-    box-shadow:2px 2px 5px black;
 
+    padding: 10px 15px;
+
+    /* Remove the default button border */
+    border: none;
+
+    /* Display a hand cursor on hover */
+    cursor: pointer;
 }
-.dropdown:hover .content{
-    display:block;
+
+
+/* Style the links inside the dropdown */
+.dropdown a {
+    display: block;
+
+    color: black;
+
+    /* Remove default link underline */
+    text-decoration: none;
+
+    padding: 10px 15px;
 }
-.dropdown:hover button{
+
+
+/* Dropdown content container */
+.dropdown .content {
+    /* Hide dropdown content initially */
+    display: none;
+
+    background-color: bisque;
+
+    /* Position dropdown below its parent container */
+    position: absolute;
+
+    /* Minimum width of the dropdown */
+    min-width: 100px;
+
+    /* Add a shadow around the dropdown */
+    box-shadow: 2px 2px 5px black;
+}
+
+
+/* Show dropdown content when hovering over the container */
+.dropdown:hover .content {
+    display: block;
+}
+
+
+/* Change button color when dropdown is hovered */
+.dropdown:hover button {
     background-color: burlywood;
 }
-.dropdown a:hover{
-    background-color:azure;
+
+
+/* Change dropdown link background when hovered */
+.dropdown a:hover {
+    background-color: azure;
 }
