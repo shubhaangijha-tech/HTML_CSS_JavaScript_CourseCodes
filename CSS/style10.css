@@ -1,61 +1,163 @@
-*{
-    box-sizing:border-box;
+/* ================================================== */
+/* 1. UNIVERSAL SELECTOR */
+/* ================================================== */
+
+
+/* Apply border-box sizing to all elements */
+* {
+    box-sizing: border-box;
 }
-body{
-    margin:0px;   
+
+
+/* ================================================== */
+/* 2. GENERAL BODY STYLING */
+/* ================================================== */
+
+body {
+    /* Remove default browser margin */
+    margin: 0px;
 }
-header{
+
+
+/* ================================================== */
+/* 3. HEADER */
+/* ================================================== */
+
+header {
     background-color: beige;
-    text-align:center;
-    padding:25px;
+
+    /* Center the heading */
+    text-align: center;
+
+    /* Add internal spacing */
+    padding: 25px;
 }
-.navbar{
+
+
+/* ================================================== */
+/* 4. NAVIGATION BAR */
+/* ================================================== */
+
+.navbar {
     background-color: aquamarine;
-    height:50px;
+
+    height: 50px;
 }
-aside{
-    width:20%;
-    float:left;
-    padding:10px;
+
+
+/* ================================================== */
+/* 5. MAIN WEBSITE LAYOUT */
+/* ================================================== */
+
+
+/* Aside: occupies 20% of the available width */
+aside {
+    width: 20%;
+
+    float: left;
+
+    padding: 10px;
 }
-section{
-    width:40%;
-    float:left;
-    padding:10px;
+
+
+/* Section: occupies 40% of the available width */
+section {
+    width: 40%;
+
+    float: left;
+
+    padding: 10px;
 }
-article{
-    width:40%;
-    float:left;
-    padding:10px;
+
+
+/* Article: occupies 40% of the available width */
+article {
+    width: 40%;
+
+    float: left;
+
+    padding: 10px;
 }
-footer{
-    display:block;
-    clear:both;
+
+
+/* ================================================== */
+/* 6. FOOTER */
+/* ================================================== */
+
+footer {
+    display: block;
+
+    /* Clear the floated aside, section and article */
+    clear: both;
+
     background-color: beige;
-    text-align:center;
-    padding:25px;
+
+    text-align: center;
+
+    padding: 25px;
 }
-@media screen and (max-width:600px){
-    aside,section,article{
-        width:100%;
+
+
+/* ================================================== */
+/* 7. RESPONSIVE DESIGN - MEDIA QUERY */
+/* ================================================== */
+
+
+/* Apply these styles when screen width is 600px or less */
+@media screen and (max-width: 600px) {
+
+    /* Make all three content sections occupy full width */
+    aside,
+    section,
+    article {
+        width: 100%;
     }
-}
-/*Format images' width and height*/
-.gallery img{
-    width: 100%;
-    height:auto;
-}
-.gallery{
-    display:inline-block;
-    border: 1px solid grey;
-    margin:5px;
-    width:200px;
 
 }
-.gallery .description{
-    padding:10px;
-    text-align:centre;
+
+
+/* ================================================== */
+/* 8. IMAGE GALLERY */
+/* ================================================== */
+
+
+/* Image styling */
+.gallery img {
+
+    /* Image takes the full width of its container */
+    width: 100%;
+
+    /* Maintain the original image aspect ratio */
+    height: auto;
 }
-.gallery:hover{
-    border:10px solid black;
+
+
+/* Gallery container */
+.gallery {
+
+    /* Allows gallery items to sit beside each other */
+    display: inline-block;
+
+    border: 1px solid grey;
+
+    margin: 5px;
+
+    width: 200px;
+}
+
+
+/* Image description */
+.gallery .description {
+
+    padding: 10px;
+
+    text-align: center;
+}
+
+
+/* Change gallery border when hovered */
+.gallery:hover {
+
+    border: 10px solid black;
+
 }
