@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, sans-serif;
+    font-size:2em;
+}
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 2em;
+    font-weight: bold;
+}
+#container{
+    text-align: center;
+}
+.btn{
+    padding: 10px 20px;
+    font-size: 1.5em;
+    color: white;
+    background-color: #4CAF50;
+    border-radius:10px;
+    cursor:pointer;
+    transition: background-color 0.3s;
+}
+.btn:hover{
+    background-color: #133615;
+}   
