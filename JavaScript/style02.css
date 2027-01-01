@@ -1,0 +1,18 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+#btn{
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color:beige;
+    font-family: Arial, sans-serif;
+    transition: background-color 0.3s ease;
+}
+#btn:hover{
+    background-color: #8a9e8b;
+}
+.lab{
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+}
